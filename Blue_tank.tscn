@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://bb1081836bka8"]
+
+[ext_resource type="Texture2D" uid="uid://6y0noa0jh6te" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_blue_outline.png" id="1_g2i4v"]
+[ext_resource type="Texture2D" uid="uid://f0gussm3hje6" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_blue.png" id="2_fybqr"]
+[ext_resource type="Texture2D" uid="uid://cwso4dg5ujy3m" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBlue_barrel1_outline.png" id="3_jw4wm"]
+[ext_resource type="Script" uid="uid://d2qchpac70lfs" path="res://Blue_Tank_barrel.gd" id="4_fybqr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eh624"]
+radius = 1245.14
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Blue Tank" type="Node2D" parent="."]
+
+[node name="TankBodyBlueOutline" type="Sprite2D" parent="Blue Tank"]
+z_index = 1
+texture = ExtResource("1_g2i4v")
+
+[node name="TankBodyBlue" type="Sprite2D" parent="Blue Tank"]
+z_index = 1
+texture = ExtResource("2_fybqr")
+
+[node name="TankBlueBarrel1Outline" type="Sprite2D" parent="Blue Tank"]
+z_index = 2
+texture = ExtResource("3_jw4wm")
+script = ExtResource("4_fybqr")
+
+[node name="Blue_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Blue_area"]
+shape = SubResource("CircleShape2D_eh624")

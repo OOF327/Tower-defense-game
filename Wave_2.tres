@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WaveData" load_steps=2 format=3 uid="uid://47m6en5oa3qe"]
+
+[ext_resource type="Script" uid="uid://cwbqew0rbfbut" path="res://level_system.gd" id="1_5sbtl"]
+
+[resource]
+script = ExtResource("1_5sbtl")
+spawn_delay = 1.0
+health = 10
+enemies = Array[int]([1, 0, 1, 0, 0, 0, 0, 1, 0, 1])

@@ -1,0 +1,363 @@
+[gd_scene load_steps=41 format=4 uid="uid://8cerfsaiexh2"]
+
+[ext_resource type="Script" uid="uid://i6q8js1fifuv" path="res://scene_handler.gd" id="1_uj6yx"]
+[ext_resource type="Resource" uid="uid://btw5kd7788vhv" path="res://Wave_1.tres" id="2_8kmxt"]
+[ext_resource type="Texture2D" uid="uid://6y0noa0jh6te" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_blue_outline.png" id="2_qjdn2"]
+[ext_resource type="Resource" uid="uid://47m6en5oa3qe" path="res://Wave_2.tres" id="3_xbtc6"]
+[ext_resource type="Resource" uid="uid://cc6e4csll44pd" path="res://Wave_3.tres" id="4_4i6rg"]
+[ext_resource type="Texture2D" uid="uid://6xxyql11aomx" path="res://Assets/Tile/terrainTiles_default.png" id="5_a6qyh"]
+[ext_resource type="Resource" uid="uid://dnwvlp5d0r6rn" path="res://Wave_4.tres" id="5_n4rtv"]
+[ext_resource type="Texture2D" uid="uid://b3wht5xr8pky4" path="res://Assets/obstacle/treeGreen_large.png" id="6_7de6e"]
+[ext_resource type="Texture2D" uid="uid://do5ylkdp76127" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_bigRed.png" id="7_lg5ed"]
+[ext_resource type="Texture2D" uid="uid://do3qua5s47iuq" path="res://Assets/obstacle/treeBrown_large.png" id="7_p4hv5"]
+[ext_resource type="Texture2D" uid="uid://bjpb5lms75w8q" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankGreen_barrel3_outline.png" id="9_4fgpj"]
+[ext_resource type="Texture2D" uid="uid://f0gussm3hje6" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_blue.png" id="9_uyfob"]
+[ext_resource type="Texture2D" uid="uid://cwso4dg5ujy3m" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBlue_barrel1_outline.png" id="10_4fgpj"]
+[ext_resource type="Script" uid="uid://7xppma0e5381" path="res://barrel_green.gd" id="10_6aui6"]
+[ext_resource type="Texture2D" uid="uid://goqjj63batwx" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_green_outline.png" id="11_6aui6"]
+[ext_resource type="Texture2D" uid="uid://6utf1e78uilg" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_green.png" id="12_bnj5v"]
+[ext_resource type="Texture2D" uid="uid://bd6ggn0jfs72f" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_bigRed_outline.png" id="14_vi2on"]
+[ext_resource type="Texture2D" uid="uid://dvxwi6hmojymj" path="res://kenney_top-down-tanks-redux/PNG/Default size/specialBarrel5_outline.png" id="15_uj6yx"]
+[ext_resource type="Texture2D" uid="uid://dvnd3gpebf27t" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_huge_outline.png" id="16_gf82c"]
+[ext_resource type="Texture2D" uid="uid://caqhphsudd8o7" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_huge.png" id="17_n4rtv"]
+[ext_resource type="Texture2D" uid="uid://d01mkb6j38kdm" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankDark_barrel3_outline.png" id="18_xt46i"]
+[ext_resource type="Script" uid="uid://1hno0onxotnv" path="res://tower_button.gd" id="21_6aui6"]
+[ext_resource type="Script" uid="uid://ba7wgbjtye2rx" path="res://control.gd" id="21_bnj5v"]
+[ext_resource type="Script" uid="uid://cajgox3rq3hm7" path="res://label_control.gd" id="24_vi2on"]
+[ext_resource type="Script" uid="uid://c7kdl4q6brsb6" path="res://enemy_spawner.gd" id="26_gf82c"]
+[ext_resource type="PackedScene" uid="uid://byssffd0rfpqd" path="res://yellow_plane.tscn" id="28_xt46i"]
+[ext_resource type="PackedScene" uid="uid://im7ye6hg6600" path="res://Red_plane.tscn" id="29_8kmxt"]
+[ext_resource type="PackedScene" uid="uid://d2mvuwqwql5s4" path="res://gray_plane.tscn" id="30_4i6rg"]
+[ext_resource type="PackedScene" uid="uid://cljk6pv5t441o" path="res://blue_plane.tscn" id="31_ivi50"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8kmxt"]
+texture = ExtResource("5_a6qyh")
+texture_region_size = Vector2i(64, 64)
+0:0/next_alternative_id = 3
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xbtc6"]
+texture = ExtResource("6_7de6e")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4i6rg"]
+texture = ExtResource("7_p4hv5")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_oce7s"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_8kmxt")
+sources/2 = SubResource("TileSetAtlasSource_xbtc6")
+sources/3 = SubResource("TileSetAtlasSource_4i6rg")
+
+[sub_resource type="Animation" id="Animation_4fgpj"]
+resource_name = "Tower slide"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6aui6"]
+_data = {
+&"Tower slide": SubResource("Animation_4fgpj")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_4fgpj"]
+font_size = 24
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_6aui6"]
+font_size = 24
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4i6rg"]
+font_size = 24
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Curve2D" id="Curve2D_gf82c"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -35, 34, 0, 0, 0, 0, 37, 33, 0, 0, 0, 0, 86, 33, 0, 0, 0, 0, 162, 34, 0, 0, 0, 0, 243, 34, 0, 0, 0, 0, 311, 34, 0, 0, 0, 0, 397, 32, 0, 0, 0, 0, 411, 53, 0, 0, 0, 0, 409, 83, 0, 0, 0, 0, 383, 94, 0, 0, 0, 0, 360, 101, 0, 0, 0, 0, 341, 153, 0, 0, 0, 0, 279, 156, 0, 0, 0, 0, 215, 160, 0, 0, 0, 0, 169, 165, 0, 0, 0, 0, 167, 219, 0, 0, 0, 0, 259, 223, 0, 0, 0, 0, 358, 223, 0, 0, 0, 0, 426, 223, 0, 0, 0, 0, 474, 219, 0, 0, 0, 0, 484, 175, 0, 0, 0, 0, 517, 155, 0, 0, 0, 0, 594, 157, 0, 0, 0, 0, 679, 168, 0, 0, 0, 0, 713, 166, 0, 0, 0, 0, 742, 216, 0, 0, 0, 0, 737, 293, 0, 0, 0, 0, 738, 358, 0, 0, 0, 0, 740, 438, 0, 0, 0, 0, 731, 512, 0, 0, 0, 0, 738, 590, 0, 0, 0, 0, 798, 602, 0, 0, 0, 0, 910, 602, 0, 0, 0, 0, 967, 602, 0, 0, 0, 0, 997, 545, 0, 0, 0, 0, 998, 460, 0, 0, 0, 0, 994, 287, 0, 0, 0, 0, 992, 207, 0, 0, 0, 0, 1013, 163, 0, 0, 0, 0, 1046, 175, 0, 0, 0, 0, 1059, 240, 0, 0, 0, 0, 1063, 337, 0, 0, 0, 0, 1061, 420, 0, 0, 0, 0, 1066, 464, 0, 0, 0, 0, 1111, 478, 0, 0, 0, 0, 1123, 408, 0, 0, 0, 0, 1121, 261, 0, 0, 0, 0, 1130, 128, 0, 0, 0, 0, 1120, 34, 0, 0, 0, 0, 1114, -70)
+}
+point_count = 50
+
+[sub_resource type="Curve2D" id="Curve2D_n4rtv"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -34, 36, 0, 0, 0, 0, 107, 31, 0, 0, 0, 0, 281, 31, 0, 0, 0, 0, 335, 29, 0, 0, 0, 0, 382, 29, 0, 0, 0, 0, 406, 41, 0, 0, 0, 0, 414, 50, 0, 0, 0, 0, 413, 61, 0, 0, 0, 0, 413, 75, 0, 0, 0, 0, 396, 91, 0, 0, 0, 0, 369, 99, 0, 0, 0, 0, 351, 108, 0, 0, 0, 0, 350, 128, 0, 0, 0, 0, 341, 155, 0, 0, 0, 0, 286, 166, 0, 0, 0, 0, 172, 164, 0, 0, 0, 0, 159, 253, 0, 0, 0, 0, 158, 352, 0, 0, 0, 0, 158, 415, 0, 0, 0, 0, 165, 474, 0, 0, 0, 0, 178, 476, 0, 0, 0, 0, 200, 479, 0, 0, 0, 0, 231, 474, 0, 0, 0, 0, 289, 481, 0, 0, 0, 0, 384, 479, 0, 0, 0, 0, 434, 473, 0, 0, 0, 0, 491, 476, 0, 0, 0, 0, 532, 479, 0, 0, 0, 0, 536, 474, 0, 0, 0, 0, 544, 459, 0, 0, 0, 0, 545, 401, 0, 0, 0, 0, 545, 358, 0, 0, 0, 0, 545, 299, 0, 0, 0, 0, 547, 258, 0, 0, 0, 0, 549, 228, 0, 0, 0, 0, 572, 222, 0, 0, 0, 0, 610, 219, 0, 0, 0, 0, 642, 221, 0, 0, 0, 0, 661, 221, 0, 0, 0, 0, 672, 205, 0, 0, 0, 0, 672, 194, 0, 0, 0, 0, 675, 151, 0, 0, 0, 0, 675, 108, 0, 0, 0, 0, 677, 66, 0, 0, 0, 0, 676, 39, 0, 0, 0, 0, 678, 25, 0, 0, 0, 0, 697, 26, 0, 0, 0, 0, 724, 26, 0, 0, 0, 0, 756, 27, 0, 0, 0, 0, 787, 26, 0, 0, 0, 0, 817, 26, 0, 0, 0, 0, 839, 30, 0, 0, 0, 0, 865, 33, 0, 0, 0, 0, 866, 73, 0, 0, 0, 0, 866, 100, 0, 0, 0, 0, 869, 139, 0, 0, 0, 0, 873, 189, 0, 0, 0, 0, 873, 230, 0, 0, 0, 0, 869, 276, 0, 0, 0, 0, 869, 328, 0, 0, 0, 0, 869, 372, 0, 0, 0, 0, 869, 421, 0, 0, 0, 0, 868, 447, 0, 0, 0, 0, 871, 459, 0, 0, 0, 0, 888, 473, 0, 0, 0, 0, 900, 478, 0, 0, 0, 0, 917, 472, 0, 0, 0, 0, 930, 422, 0, 0, 0, 0, 932, 382, 0, 0, 0, 0, 936, 350, 0, 0, 0, 0, 965, 343, 0, 0, 0, 0, 991, 345, 0, 0, 0, 0, 991, 280, 0, 0, 0, 0, 990, 227, 0, 0, 0, 0, 990, 193, 0, 0, 0, 0, 997, 173, 0, 0, 0, 0, 1022, 158, 0, 0, 0, 0, 1061, 165, 0, 0, 0, 0, 1059, 225, 0, 0, 0, 0, 1057, 285, 0, 0, 0, 0, 1054, 321, 0, 0, 0, 0, 1056, 411, 0, 0, 0, 0, 1060, 474, 0, 0, 0, 0, 1098, 477, 0, 0, 0, 0, 1122, 455, 0, 0, 0, 0, 1125, 397, 0, 0, 0, 0, 1116, 354, 0, 0, 0, 0, 1116, 289, 0, 0, 0, 0, 1113, 239, 0, 0, 0, 0, 1116, 185, 0, 0, 0, 0, 1117, 133, 0, 0, 0, 0, 1121, 53, 0, 0, 0, 0, 1123, 15, 0, 0, 0, 0, 1121, -45)
+}
+point_count = 94
+
+[node name="SceneHandler" type="Node"]
+script = ExtResource("1_uj6yx")
+wave_files = Array[Resource]([ExtResource("2_8kmxt"), ExtResource("3_xbtc6"), ExtResource("4_4i6rg"), ExtResource("5_n4rtv")])
+enemy_spawner_path = NodePath("Enemy Spawner")
+start_button_path = NodePath("Control/Start")
+pause_button_path = NodePath("Control/Pause")
+pause_timeout = 10.0
+start_resume_action = "Space_Button"
+metadata/_edit_vertical_guides_ = [-555.0]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+tile_set = SubResource("TileSet_oce7s")
+
+[node name="Layer1" type="TileMapLayer" parent="."]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAAAAAEAAAAAAAAAAAABAAEAAAAAAAAAAAACAAEAAAAAAAAAAAADAAEAAAAAAAEAAAAEAAEAAAAAAAEAAAAAAAIAAAAAAAEAAAAAAAMAAAAAAAEAAAAAAAQAAAAAAAEAAAAAAAUAAAAAAAAAAAAAAAYAAAAAAAEAAAAAAAcAAAAIAAEAAAAAAAgAAAAAAAIAAAABAAgAAAAAAAIAAAABAAkAAAAAAAIAAAABAAcAAAAIAAEAAAABAAYAAAAAAAAAAAABAAUAAAAAAAEAAAABAAMAAAAAAAAAAAABAAIAAAAAAAAAAAAAAAkAAAAAAAIAAAABAAQAAAAAAAEAAAACAAgAAAAIAAAAAAACAAkAAAAIAAAAAAADAAkAAAAAAAEAAAADAAgAAAAAAAEAAAAEAAgAAAAAAAEAAAAEAAkAAAAAAAAAAAAFAAkAAAAAAAAAAAAFAAgAAAAAAAEAAAAGAAgAAAAAAAEAAAAGAAkAAAAAAAAAAAAHAAkAAAAAAAAAAAAHAAgAAAAAAAEAAAAIAAkAAAAAAAEAAAAIAAgAAAAAAAEAAAAHAAYAAAAAAAAAAAAHAAUAAAAAAAAAAAAHAAQAAAAAAAAAAAAGAAQAAAAAAAAAAAAGAAUAAAAAAAAAAAAGAAYAAAAAAAAAAAAFAAUAAAAAAAAAAAAFAAQAAAAAAAAAAAAFAAYAAAAAAAAAAAAEAAYAAAAAAAAAAAAEAAUAAAAAAAAAAAAEAAQAAAAAAAAAAAADAAQAAAAAAAAAAAADAAUAAAAAAAAAAAADAAYAAAAAAAAAAAAGAAIAAAAAAAAAAAAHAAAAAAAAAAAAAAAHAAEAAAAAAAEAAAAIAAEAAAAAAAEAAAAIAAAAAAAAAAAAAAAJAAAAAAAHAAAAAAAJAAEAAAAHAAAAAAAJAAQAAAAHAAAAAAAJAAUAAAAHAAAAAAAJAAYAAAAHAAAAAAAJAAcAAAAHAAAAAAAJAAgAAAAHAAAAAAAJAAkAAAAHAAAAAAAKAAQAAAAAAAMAAAAKAAUAAAAAAAIAAAAKAAYAAAAAAAIAAAAKAAcAAAAAAAMAAAAKAAgAAAAAAAMAAAAKAAkAAAAAAAIAAAALAAEAAAAAAAIAAAAMAAEAAAAAAAIAAAAMAAIAAAAAAAMAAAAMAAMAAAAAAAIAAAAMAAQAAAAAAAIAAAAMAAUAAAAAAAMAAAAMAAYAAAAAAAMAAAAMAAcAAAAAAAMAAAAMAAgAAAAAAAIAAAANAAgAAAAAAAIAAAAOAAgAAAAAAAMAAAAOAAQAAAAAAAMAAAAOAAMAAAAAAAMAAAAOAAIAAAAAAAIAAAAOAAEAAAAAAAIAAAAOAAAAAAAAAAIAAAAPAAAAAAAAAAMAAAAPAAEAAAAAAAMAAAAQAAEAAAAAAAIAAAAQAAAAAAAAAAIAAAAQAAgAAAAAAAIAAAAQAAkAAAAIAAAAAAARAAkAAAAAAAAAAAARAAgAAAAHAAEAAAA=")
+tile_set = SubResource("TileSet_oce7s")
+
+[node name="Layer0" type="TileMapLayer" parent="."]
+use_parent_material = true
+position = Vector2(0, -1.52588e-05)
+tile_map_data = PackedByteArray("AAAAAAAAAAACAAAAAAABAAAAAAACAAAAAAACAAAAAAACAAAAAAADAAAAAAACAAAAAAAEAAAAAAACAAAAAAAFAAAAAAACAAAAAAAGAAAAAAAEAAEAAAAGAAEAAAAGAAEAAAAFAAEAAAADAAEAAAAFAAIAAAAGAAEAAAAEAAIAAAACAAAAAAADAAIAAAACAAAAAAACAAIAAAADAAEAAAACAAMAAAADAAAAAAACAAQAAAABAAAAAAACAAUAAAABAAAAAAACAAYAAAABAAAAAAADAAMAAAACAAAAAAAEAAMAAAACAAAAAAAFAAMAAAACAAAAAAAGAAMAAAACAAAAAAADAAcAAAACAAAAAAAEAAcAAAACAAAAAAAFAAcAAAACAAAAAAAGAAcAAAACAAAAAAAHAAcAAAACAAAAAAACAAcAAAAFAAEAAAAIAAcAAAAGAAEAAAAHAAMAAAAGAAEAAAAHAAIAAAADAAEAAAAIAAIAAAACAAAAAAAIAAYAAAABAAAAAAAIAAUAAAABAAAAAAAIAAQAAAABAAAAAAAIAAMAAAADAAEAAAAJAAMAAAAJAAIAAAAJAAIAAAAJAAIAAAAKAAMAAAAGAAMAAAAKAAIAAAACAAMAAAAKAAEAAAABAAIAAAANAAEAAAABAAIAAAANAAIAAAABAAIAAAANAAMAAAABAAIAAAANAAQAAAABAAIAAAANAAUAAAABAAIAAAANAAYAAAABAAIAAAALAAMAAAABAAIAAAALAAQAAAABAAIAAAALAAUAAAABAAIAAAALAAYAAAABAAIAAAALAAgAAAABAAIAAAALAAcAAAABAAIAAAALAAIAAAAEAAMAAAANAAAAAAAEAAMAAAAQAAIAAAAEAAMAAAAPAAIAAAADAAMAAAAKAAAAAAADAAMAAAANAAcAAAAFAAMAAAALAAkAAAAFAAMAAAAQAAcAAAAFAAMAAAAOAAcAAAAGAAMAAAAPAAkAAAAGAAMAAAARAAcAAAAGAAMAAAAPAAMAAAABAAIAAAAPAAQAAAABAAIAAAAPAAUAAAAEAAIAAAAPAAYAAAABAAIAAAAPAAcAAAABAAIAAAAPAAgAAAABAAIAAAAOAAUAAAADAAMAAAAOAAYAAAABAAIAAAAMAAkAAAACAAIAAAANAAkAAAACAAIAAAAOAAkAAAACAAIAAAAQAAMAAAABAAIAAAAQAAQAAAABAAIAAAAQAAUAAAABAAIAAAAQAAYAAAABAAIAAAARAAYAAAABAAIAAAARAAUAAAABAAIAAAARAAQAAAABAAIAAAARAAMAAAABAAIAAAARAAIAAAABAAIAAAARAAEAAAABAAIAAAARAAAAAAABAAIAAAALAAAAAAACAAIAAAAMAAAAAAACAAIAAAAGAAgAAgAAAAAAAAAAAAIAAgAAAAAAAAAHAAEAAgAAAAAAAAAKAAcAAwAAAAAAAAAMAAMAAwAAAAAAAAAPAAAAAwAAAAAAAAA=")
+tile_set = SubResource("TileSet_oce7s")
+rendering_quadrant_size = 18
+
+[node name="Green Tank" type="Node2D" parent="."]
+z_index = 1
+position = Vector2(139, -161)
+rotation = 1.75286
+
+[node name="TankBodyGreenOutline" type="Sprite2D" parent="Green Tank"]
+position = Vector2(53.8338, -80.7011)
+rotation = -1.75286
+texture = ExtResource("11_6aui6")
+
+[node name="TankBodyGreen" type="Sprite2D" parent="Green Tank"]
+position = Vector2(51.8669, -80.339)
+rotation = -1.75286
+texture = ExtResource("12_bnj5v")
+
+[node name="Barrel green" type="Sprite2D" parent="Green Tank"]
+position = Vector2(40.0652, -78.1663)
+rotation = -0.176781
+texture = ExtResource("9_4fgpj")
+script = ExtResource("10_6aui6")
+
+[node name="Red Tank" type="Node2D" parent="."]
+
+[node name="TankBodyBigRed" type="Sprite2D" parent="Red Tank"]
+position = Vector2(-136, -73)
+texture = ExtResource("7_lg5ed")
+
+[node name="TankBodyBigRedOutline" type="Sprite2D" parent="Red Tank"]
+position = Vector2(-135, -74)
+texture = ExtResource("14_vi2on")
+
+[node name="SpecialBarrel5Outline" type="Sprite2D" parent="Red Tank"]
+position = Vector2(-137, -76)
+texture = ExtResource("15_uj6yx")
+
+[node name="Black Tank" type="Node2D" parent="."]
+
+[node name="TankBodyHugeOutline" type="Sprite2D" parent="Black Tank"]
+position = Vector2(-236, -93)
+texture = ExtResource("16_gf82c")
+
+[node name="TankBodyHuge" type="Sprite2D" parent="Black Tank"]
+position = Vector2(-237, -94)
+texture = ExtResource("17_n4rtv")
+
+[node name="TankDarkBarrel3Outline" type="Sprite2D" parent="Black Tank"]
+position = Vector2(-237, -118)
+texture = ExtResource("18_xt46i")
+
+[node name="TankDarkBarrel3Outline2" type="Sprite2D" parent="Black Tank"]
+position = Vector2(-237, -84)
+texture = ExtResource("18_xt46i")
+
+[node name="Blue Tank" type="Node2D" parent="."]
+
+[node name="TankBodyBlueOutline" type="Sprite2D" parent="Blue Tank"]
+position = Vector2(-332, -94)
+texture = ExtResource("2_qjdn2")
+
+[node name="TankBodyBlue" type="Sprite2D" parent="Blue Tank"]
+position = Vector2(-333, -94)
+texture = ExtResource("9_uyfob")
+
+[node name="TankBlueBarrel1Outline" type="Sprite2D" parent="Blue Tank"]
+position = Vector2(-332, -97)
+texture = ExtResource("10_4fgpj")
+
+[node name="Control" type="Control" parent="."]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("21_bnj5v")
+
+[node name="Tower button" type="Button" parent="Control"]
+process_mode = 3
+layout_mode = 0
+offset_left = 12.0
+offset_top = 571.0
+offset_right = 119.0
+offset_bottom = 635.0
+theme_override_font_sizes/font_size = 24
+text = "Towers"
+script = ExtResource("21_6aui6")
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+layout_mode = 0
+offset_left = -251.0
+offset_top = 2.0
+offset_bottom = 643.0
+color = Color(0.286275, 0.12549, 0, 0.262745)
+
+[node name="Start" type="Button" parent="Control"]
+process_mode = 3
+layout_mode = 0
+offset_left = 1061.0
+offset_top = 581.0
+offset_right = 1156.0
+offset_bottom = 644.0
+text = "Start"
+
+[node name="Pause" type="Button" parent="Control"]
+process_mode = 3
+layout_mode = 0
+offset_left = 1061.0
+offset_top = 581.0
+offset_right = 1157.0
+offset_bottom = 644.0
+text = "Pause "
+
+[node name="Spigetti" type="Label" parent="."]
+z_index = 1
+anchors_preset = -1
+anchor_right = 0.136
+anchor_bottom = 0.138
+offset_left = -1.0
+offset_top = 382.0
+offset_right = -29.672
+offset_bottom = 370.576
+text = "Progress"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_6aui6")
+}
+
+[node name="Label_Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("24_vi2on")
+
+[node name="MONEY" type="Label" parent="Label_Control"]
+layout_mode = 0
+offset_left = 291.0
+offset_top = 590.0
+offset_right = 396.0
+offset_bottom = 624.0
+text = "Money: $"
+label_settings = SubResource("LabelSettings_4fgpj")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Lives" type="Label" parent="Label_Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.09
+anchor_bottom = 0.14
+offset_left = 165.0
+offset_top = 590.0
+offset_right = 226.4
+offset_bottom = 618.4
+text = "Lives:"
+label_settings = SubResource("LabelSettings_6aui6")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Level" type="Label" parent="Label_Control"]
+layout_mode = 0
+offset_left = 450.0
+offset_top = 585.0
+offset_right = 599.0
+offset_bottom = 630.0
+text = "Level:"
+label_settings = SubResource("LabelSettings_4i6rg")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Enemy Spawner" type="Node" parent="."]
+script = ExtResource("26_gf82c")
+enemy_scenes = Array[PackedScene]([ExtResource("30_4i6rg"), ExtResource("31_ivi50"), ExtResource("28_xt46i"), ExtResource("29_8kmxt")])
+spawn_points = Array[NodePath]([NodePath("SpawnPoint")])
+
+[node name="Timer" type="Timer" parent="Enemy Spawner"]
+
+[node name="SpawnPoint" type="Marker2D" parent="Enemy Spawner"]
+
+[node name="Short" type="Path2D" parent="Enemy Spawner"]
+curve = SubResource("Curve2D_gf82c")
+
+[node name="Long" type="Path2D" parent="Enemy Spawner"]
+curve = SubResource("Curve2D_n4rtv")
+
+[node name="EndMarker" type="Marker2D" parent="Enemy Spawner"]
+position = Vector2(1122, -1)
+
+[connection signal="pressed" from="Control/Tower button" to="Control" method="_on_tower_button_pressed"]
+[connection signal="pressed" from="Control/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Control/Start" to="Control" method="_on_start_pressed"]
+[connection signal="pressed" from="Control/Pause" to="." method="_on_pause_pressed"]
+[connection signal="pressed" from="Control/Pause" to="Control" method="_on_pause_pressed"]

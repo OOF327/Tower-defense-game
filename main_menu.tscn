@@ -1,0 +1,46 @@
+[gd_scene load_steps=2 format=3 uid="uid://bpah2yokl4ni3"]
+
+[ext_resource type="Script" uid="uid://dmqoiq2qgisbc" path="res://Maine_Menu.gd" id="1_06t4h"]
+
+[node name="Main Menu" type="Node2D"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_06t4h")
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+z_index = 8
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 645.0
+color = Color(0.187176, 0.187176, 0.187176, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Start" type="Button" parent="Control/ColorRect"]
+process_mode = 3
+z_index = 8
+layout_mode = 0
+offset_left = 162.0
+offset_top = 298.0
+offset_right = 403.0
+offset_bottom = 396.0
+text = "Start Game"
+metadata/_edit_use_anchors_ = true
+
+[node name="Quit" type="Button" parent="Control/ColorRect"]
+process_mode = 3
+z_index = 8
+layout_mode = 0
+offset_left = 650.0
+offset_top = 298.0
+offset_right = 891.0
+offset_bottom = 396.0
+text = "Quit Game"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Control/ColorRect/Start" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/ColorRect/Quit" to="Control" method="_on_quit_pressed"]

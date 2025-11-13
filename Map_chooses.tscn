@@ -1,0 +1,50 @@
+[gd_scene load_steps=2 format=3 uid="uid://byabu7f78yhaa"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4uvid"]
+font_size = 42
+font_color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 123.0
+offset_bottom = 91.0
+
+[node name="Map1" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 118.0
+offset_top = 218.0
+offset_right = 335.0
+offset_bottom = 405.0
+
+[node name="Panel" type="Panel" parent="Control"]
+layout_mode = 0
+offset_left = -2.0
+offset_top = 2.0
+offset_right = 1150.0
+offset_bottom = 653.0
+
+[node name="Map3" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 778.0
+offset_top = 209.0
+offset_right = 1001.0
+offset_bottom = 406.0
+
+[node name="Map_label" type="Label" parent="Control"]
+layout_mode = 0
+offset_right = 1147.0
+offset_bottom = 105.0
+text = "Choose the Map You Want!!!!"
+label_settings = SubResource("LabelSettings_4uvid")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="map2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 427.0
+offset_top = 215.0
+offset_right = 656.0
+offset_bottom = 424.0

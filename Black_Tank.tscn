@@ -1,0 +1,46 @@
+[gd_scene load_steps=8 format=3 uid="uid://bpdlxdofw6r0h"]
+
+[ext_resource type="Texture2D" uid="uid://dvnd3gpebf27t" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_huge_outline.png" id="1_guxir"]
+[ext_resource type="Texture2D" uid="uid://caqhphsudd8o7" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_huge.png" id="2_sjka2"]
+[ext_resource type="Texture2D" uid="uid://d01mkb6j38kdm" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankDark_barrel3_outline.png" id="3_npgul"]
+[ext_resource type="Script" uid="uid://dicoxw7keynac" path="res://tank_dark_barrel_3_outline.gd" id="4_npgul"]
+[ext_resource type="Script" uid="uid://ba1f853hifa32" path="res://tank_dark_barrel_3_outline_2.gd" id="5_7txnd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_guxir"]
+radius = 140.004
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sjka2"]
+radius = 578.105
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Black Tank" type="Node2D" parent="."]
+
+[node name="Barrel1" type="Area2D" parent="Black Tank"]
+position = Vector2(-1, -1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Black Tank/Barrel1"]
+position = Vector2(0, -18)
+shape = SubResource("CircleShape2D_guxir")
+
+[node name="TankBodyHugeOutline" type="Sprite2D" parent="Black Tank"]
+texture = ExtResource("1_guxir")
+
+[node name="TankBodyHuge" type="Sprite2D" parent="Black Tank"]
+texture = ExtResource("2_sjka2")
+
+[node name="TankDarkBarrel3Outline" type="Sprite2D" parent="Black Tank"]
+position = Vector2(-1, -18)
+texture = ExtResource("3_npgul")
+script = ExtResource("4_npgul")
+
+[node name="TankDarkBarrel3Outline2" type="Sprite2D" parent="Black Tank"]
+position = Vector2(0, 14)
+texture = ExtResource("3_npgul")
+script = ExtResource("5_7txnd")
+
+[node name="Barrel2" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Barrel2"]
+position = Vector2(0, 20)
+shape = SubResource("CircleShape2D_sjka2")

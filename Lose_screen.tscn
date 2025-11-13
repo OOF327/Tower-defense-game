@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3 uid="uid://c5qymeupf0tjm"]
+
+[ext_resource type="Script" uid="uid://cjwkwmklai8gt" path="res://Restart.gd" id="1_i4yxe"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_i4yxe")
+
+[node name="ColorRect" type="ColorRect" parent="Control"]
+z_index = 100
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 652.0
+color = Color(0.0156863, 0.0156863, 0.0156863, 0.454902)
+
+[node name="Control" type="Control" parent="Control/ColorRect"]
+anchors_preset = 0
+offset_right = 1153.0
+offset_bottom = 652.0
+
+[node name="Return to menu" type="Button" parent="Control/ColorRect"]
+process_mode = 3
+z_index = 100
+layout_mode = 0
+offset_left = 225.0
+offset_top = 223.0
+offset_right = 436.0
+offset_bottom = 321.0
+text = "Return to Main menu"
+
+[node name="Restart" type="Button" parent="Control/ColorRect"]
+process_mode = 3
+z_index = 100
+layout_mode = 0
+offset_left = 698.0
+offset_top = 223.0
+offset_right = 909.0
+offset_bottom = 321.0
+text = "Restart Game"
+
+[connection signal="pressed" from="Control/ColorRect/Return to menu" to="Control" method="_on_return_to_menu_pressed"]
+[connection signal="pressed" from="Control/ColorRect/Restart" to="Control" method="_on_restart_pressed"]

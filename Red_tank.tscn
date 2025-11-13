@@ -1,0 +1,32 @@
+[gd_scene load_steps=6 format=3 uid="uid://dhwf8hx2hhwy5"]
+
+[ext_resource type="Texture2D" uid="uid://do5ylkdp76127" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_bigRed.png" id="1_xo58m"]
+[ext_resource type="Texture2D" uid="uid://bd6ggn0jfs72f" path="res://kenney_top-down-tanks-redux/PNG/Default size/tankBody_bigRed_outline.png" id="2_31mkh"]
+[ext_resource type="Texture2D" uid="uid://dvxwi6hmojymj" path="res://kenney_top-down-tanks-redux/PNG/Default size/specialBarrel5_outline.png" id="3_lvfv7"]
+[ext_resource type="Script" uid="uid://dm6w3aeick40p" path="res://red_tank_barrel.gd" id="4_31mkh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ogpkc"]
+radius = 177.023
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Red Tank" type="Node2D" parent="."]
+
+[node name="TankBodyBigRed" type="Sprite2D" parent="Red Tank"]
+z_index = 1
+texture = ExtResource("1_xo58m")
+
+[node name="TankBodyBigRedOutline" type="Sprite2D" parent="Red Tank"]
+z_index = 1
+texture = ExtResource("2_31mkh")
+
+[node name="Red_area" type="Area2D" parent="Red Tank"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Red Tank/Red_area"]
+shape = SubResource("CircleShape2D_ogpkc")
+
+[node name="SpecialBarrel5Outline" type="Sprite2D" parent="Red Tank"]
+z_index = 2
+rotation = 0.0085173
+texture = ExtResource("3_lvfv7")
+script = ExtResource("4_31mkh")
